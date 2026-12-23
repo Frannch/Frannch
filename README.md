@@ -1,6 +1,7 @@
 # ¡Hola! Soy Fran 👋
+<img align="right" width="320" src="./max-verstappen-max-verstappen-donut.gif" alt="Max Verstappen GIF" />
 
-<img align="right" width="320" src="https://tenor.com/oOxOCiaOblz.gif" alt="Max Verstappen GIF" />
+
 
 Estudiante de **4to año de Ciencias de la Computación** en **FAMAF (UNC)**, Córdoba, Argentina. Apasionado por el desarrollo backend/full-stack, la resolución de problemas y entender cómo funcionan las cosas desde el código hasta el hardware. Fuera de la terminal, sigo de cerca la **Fórmula 1** 🏎️💨 *(team Verstappen)*.
 
@@ -42,6 +43,7 @@ Estudiante de **4to año de Ciencias de la Computación** en **FAMAF (UNC)**, C�
 </p>
 
 ---
+
 
 ### ✨ Visitantes
 
