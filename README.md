@@ -11,6 +11,7 @@ Estudiante de **4to año de Ciencias de la Computación** en **FAMAF (UNC)**, C�
 - ⚙️ Uso seguido: `Python` `FastAPI` `React` `MySQL` `Docker`
 - 🧩 También trabajé con bajo nivel y otros paradigmas: `Scala` `LEGv8` `Verilog`
 - 🧭 Voluntario en **Scouts de Argentina** (Ayudante de Comunidad Caminante) y entusiasta de la impresión 3D.
+- 📦 Migrando y documentando progresivamente mis proyectos y laboratorios de la facultad desde mi cuenta institucional a este perfil.
 - 💬 Pregúntame sobre: desarrollo web, arquitectura de computadoras, F1 o impresión 3D.
 - 📫 Cómo contactarme: **franciscoirazoqui.com@gmail.com**
 
