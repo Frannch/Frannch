@@ -7,7 +7,7 @@ Estudiante de **4to año de Ciencias de la Computación** en **FAMAF (UNC)**, C�
 ### 🚀 Sobre mí
 
 - 🎓 Cursando la **Licenciatura en Ciencias de la Computación** en FAMAF - UNC.
-- 🔭 Actualmente refactorizando y mejorando **[Futbot](https://github.com/Frannch/futbot-frontend)** (proyecto full-stack de gestión de clubes de fútbol con partidos en vivo).
+- 🔭 Actualmente refactorizando y mejorando **[Futbot](https://github.com/Frannch/Futbot_Frontend)** (proyecto full-stack de gestión de clubes de fútbol con partidos en vivo).
 - ⚙️ Uso seguido: `Python` `FastAPI` `React` `MySQL` `Docker`
 - 🧩 También trabajé con bajo nivel y otros paradigmas: `Scala` `LEGv8` `Verilog`
 - 🧭 Voluntario en **Scouts de Argentina** (Ayudante de Comunidad Caminante) y entusiasta de la impresión 3D.
